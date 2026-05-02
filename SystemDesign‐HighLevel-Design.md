@@ -86,23 +86,22 @@ Topic | DifficultyType | Url
 -- | -- | --
 Design LeetCode | Easy | https://systemdesignschool.io/problems/leetcode/solution?utm_source=neetcode
 Design URL   Shortener | Easy | https://systemdesignschool.io/problems/url-shortener/solution?utm_source=neetcode
-Design Webhook | Easy | Webhook   System Design \| System Design Interview Question
-Design Google Docs | Medium | Google Docs   System Design \| System Design Interview Question
-Design Spotify Top K Songs | Hard | Design Spotify   Top K Songs, Top K Heavy Hitters \| System Design Interview Question
-Design Yelp | Easy | Design   Yelp \| System Design Interview Question
-Design Rate Limiter | Easy | Design Rate   Limiter \| System Design Interview Question
-Design Pastebin | Easy | Design Pastebin:   Text Storage and Sharing System
-Design Realtime Monitoring System | Easy | System Design   Realtime Monitoring System: A Complete Walkthrough
-Design   Typeahead System | Easy | Design   Typeahead (Autocomplete) System: A Complete Walkthrough
-Design a   Comment System | Medium | Design   a Comment System: A Comprehensive Guide
-Design Twitter | Medium | Design   Twitter: A Comprehensive Guide
-Design   WhatsApp | Hard | WhatsApp   System Design: Building a Scalable Messaging App like WeChat, Telegram, and   Messenger
-Design Dropbox | Hard | Design   Dropbox System: A Complete Walkthrough
-Design YouTube | Hard | Design   YouTube System: A Comprehensive Guide
-Design Uber | Hard | Design Uber \|   System Design Interview Question
-Design Google   Maps | Hard |  
-Design TicketMaster | Hard | Design   Ticketmaster: A Comprehensive Guide
-Design Netflix | Medium | Design   Netflix: A Comprehensive Guide
+Design Webhook | Easy | https://systemdesignschool.io/problems/webhook/solution?utm_source=neetcode
+Design Google Docs | Medium | https://systemdesignschool.io/problems/google-doc/solution?utm_source=neetcode
+Design Spotify Top K Songs | Hard | https://systemdesignschool.io/problems/topk/solution?utm_source=neetcode
+Design Yelp | Easy | https://systemdesignschool.io/problems/yelp/solution?utm_source=neetcode
+Design Rate Limiter | Easy | https://systemdesignschool.io/problems/rate-limiter/solution?utm_source=neetcode
+Design Pastebin | Easy | https://systemdesignschool.io/problems/pastebin/solution?utm_source=neetcode
+Design Realtime Monitoring System | Easy | https://systemdesignschool.io/problems/realtime-monitoring-system/solution?utm_source=neetcode
+Design   Typeahead System | Easy | https://systemdesignschool.io/problems/typeahead/solution?utm_source=neetcode
+Design a   Comment System | Medium | https://systemdesignschool.io/problems/comment-system/solution?utm_source=neetcode
+Design Twitter | Medium | https://systemdesignschool.io/problems/twitter/solution?utm_source=neetcode
+Design   WhatsApp | Hard | https://systemdesignschool.io/problems/chatapp/solution?utm_source=neetcode
+Design Dropbox | Hard | https://systemdesignschool.io/problems/dropbox/solution?utm_source=neetcode
+Design YouTube | Hard | https://systemdesignschool.io/problems/youtube/solution?utm_source=neetcode
+Design Uber | Hard | https://systemdesignschool.io/problems/uber/solution?utm_source=neetcode 
+Design TicketMaster | Hard | https://systemdesignschool.io/problems/ticketmaster/solution?utm_source=neetcode
+Design Netflix | Medium | https://systemdesignschool.io/problems/netflix/solution?utm_source=neetcode
 
 
 
