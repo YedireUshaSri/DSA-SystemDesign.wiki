@@ -84,8 +84,8 @@ td
 
 Topic | DifficultyType | Url
 -- | -- | --
-Design LeetCode | Easy | Design   LeetCode Online Judge \| System Design Interview Question
-Design URL   Shortener | Easy | Design   URL Shortener \| System Design Interview Question
+Design LeetCode | Easy | https://systemdesignschool.io/problems/leetcode/solution?utm_source=neetcode
+Design URL   Shortener | Easy | https://systemdesignschool.io/problems/url-shortener/solution?utm_source=neetcode
 Design Webhook | Easy | Webhook   System Design \| System Design Interview Question
 Design Google Docs | Medium | Google Docs   System Design \| System Design Interview Question
 Design Spotify Top K Songs | Hard | Design Spotify   Top K Songs, Top K Heavy Hitters \| System Design Interview Question
